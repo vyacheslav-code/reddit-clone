@@ -52,7 +52,7 @@ node --version  # Should be v20.x.x or higher
 
 1. Clone the repository:
 ```bash
-git clone <your-repo-url>
+git clone git@github.com:vyacheslav-code/reddit-clone.git
 cd reddit-clone
 ```
 
